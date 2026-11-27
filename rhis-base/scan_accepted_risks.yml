@@ -8,8 +8,8 @@
 #   - New CVEs with a fix are flagged as actionable
 #   - fix_available status is updated each scan
 #
-# Last reconciled: 2026-11-16
-# Review by: 2026-11-30
+# Last reconciled: 2026-11-26
+# Review by: 2026-12-10
 #
 # Read by: scan_base_post_build.yml, scan_provisioner_post_build.yml
 
@@ -24,20 +24,20 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-16"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-30"
 
-  # ── openssh, openssh-clients ────────────────────────────────
+  # ── ansible-core ────────────────────────────────────────────
 
-  CVE-2026-106583:
+  CVE-2026-105929:
     severity: High
-    packages: ["openssh", "openssh-clients"]
+    packages: ["ansible-core"]
     fix_available: false
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
-    accepted_date: "2026-11-16"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-30"
+    accepted_date: "2026-11-26"
+    last_scanned: "2026-11-26"
+    review_by: "2026-12-10"
 
   # ── git, git-core, git-core-doc, perl-Git ───────────────────
 
@@ -48,7 +48,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-16"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-30"
 
   CVE-2026-114466:
@@ -58,7 +58,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-16"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-30"
 
   # ── python3-dns ─────────────────────────────────────────────
@@ -70,22 +70,8 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-10-28"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-11"
-
-  # ── expat ───────────────────────────────────────────────────
-
-  CVE-2026-115506:
-    severity: High
-    packages: ["expat"]
-    fix_available: false
-    reason: "Auto-accepted — no fix available from vendor"
-    accepted_by: "parmstro"
-    accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-26"
-
-  # ── python3-pyasn1, python3-pyasn1-modules ──────────────────
 
   CVE-2026-119194:
     severity: High
@@ -94,7 +80,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   CVE-2026-119195:
@@ -104,7 +90,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   CVE-2026-119196:
@@ -114,7 +100,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   CVE-2026-119197:
@@ -124,7 +110,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   # ── sqlite-libs ─────────────────────────────────────────────
@@ -136,17 +122,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-26"
-
-  CVE-2026-119374:
-    severity: High
-    packages: ["sqlite-libs"]
-    fix_available: false
-    reason: "Auto-accepted — no fix available from vendor"
-    accepted_by: "parmstro"
-    accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   CVE-2026-119379:
@@ -156,7 +132,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   CVE-2026-119586:
@@ -166,7 +142,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   # ── rsync ───────────────────────────────────────────────────
@@ -178,7 +154,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
   # ── json-glib ───────────────────────────────────────────────
@@ -190,50 +166,32 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-11-26"
 
-  # ── gdb-gdbserver ───────────────────────────────────────────
+  # ── libzstd ─────────────────────────────────────────────────
 
-  CVE-2026-121994:
+  CVE-2026-124851:
     severity: High
-    packages: ["gdb-gdbserver"]
+    packages: ["libzstd"]
     fix_available: false
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
-    accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-26"
+    accepted_date: "2026-11-26"
+    last_scanned: "2026-11-26"
+    review_by: "2026-12-10"
 
-  CVE-2026-121995:
+  # ── gpgme, python3-gpg ──────────────────────────────────────
+
+  CVE-2026-129975:
     severity: High
-    packages: ["gdb-gdbserver"]
+    packages: ["gpgme", "python3-gpg"]
     fix_available: false
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
-    accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-26"
-
-  CVE-2026-121996:
-    severity: High
-    packages: ["gdb-gdbserver"]
-    fix_available: false
-    reason: "Auto-accepted — no fix available from vendor"
-    accepted_by: "parmstro"
-    accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-26"
-
-  CVE-2026-121997:
-    severity: High
-    packages: ["gdb-gdbserver"]
-    fix_available: false
-    reason: "Auto-accepted — no fix available from vendor"
-    accepted_by: "parmstro"
-    accepted_date: "2026-11-12"
-    last_scanned: "2026-11-16"
-    review_by: "2026-11-26"
+    accepted_date: "2026-11-26"
+    last_scanned: "2026-11-26"
+    review_by: "2026-12-10"
 
   # ── ansible-core ────────────────────────────────────────────
 
@@ -244,19 +202,7 @@ accepted_cves:
     reason: "No fix available from Red Hat."
     accepted_by: "parmstro"
     accepted_date: "2026-09-29"
-    last_scanned: "2026-11-16"
-    review_by: "2026-10-13"
-
-  # ── vim-common, vim-enhanced, vim-filesystem, vim-minimal ───
-
-  CVE-2026-43961:
-    severity: High
-    packages: ["vim-common", "vim-enhanced", "vim-filesystem", "vim-minimal"]
-    fix_available: false
-    reason: "No fix available from Red Hat."
-    accepted_by: "parmstro"
-    accepted_date: "2026-09-29"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-10-13"
 
   # ── python3-pip, python3-pip-wheel ──────────────────────────
@@ -268,7 +214,7 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-10-09"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-10-23"
 
   CVE-2026-59885:
@@ -278,7 +224,7 @@ accepted_cves:
     reason: "No fix available from Red Hat."
     accepted_by: "parmstro"
     accepted_date: "2026-09-29"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-10-13"
 
   # ── expat ───────────────────────────────────────────────────
@@ -290,7 +236,7 @@ accepted_cves:
     reason: "No fix available from Red Hat."
     accepted_by: "parmstro"
     accepted_date: "2026-09-29"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-10-13"
 
   # ── ansible-core ────────────────────────────────────────────
@@ -302,5 +248,5 @@ accepted_cves:
     reason: "Auto-accepted — no fix available from vendor"
     accepted_by: "parmstro"
     accepted_date: "2026-10-09"
-    last_scanned: "2026-11-16"
+    last_scanned: "2026-11-26"
     review_by: "2026-10-23"

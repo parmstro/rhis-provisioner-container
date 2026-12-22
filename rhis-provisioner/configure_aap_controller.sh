@@ -48,8 +48,7 @@ ansible-playbook --inventory $inventory \
                  --ask-vault-pass \
                  --extra-vars "vault_dir=/rhis/vars/vault" \
                  --limit=platform_installer \
-                 --extra-vars "role_name=platform_post" \
-                 run_role.yml
+                 aap_configure.yml
 
 duration=$SECONDS
 printf "\n${GREEN}End Time: %(%T)T${NC}\n" -1
